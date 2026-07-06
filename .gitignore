@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+
+# playwright + allure
+test-results/
+playwright-report/
+allure-results/
+allure-report/
+.auth/
+
+*.log
+.DS_Store
